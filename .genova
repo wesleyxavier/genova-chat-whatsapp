@@ -1,0 +1,88 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-25",
+    "ai_model":  "gemini-neon-medium",
+    "backfill":  false,
+    "stack":  [
+                  "frontend",
+                  "rust"
+              ],
+    "spec_flow":  "",
+    "docker":  true,
+    "hook":  true,
+    "remote_provider":  "github",
+    "decisions":  {
+                      "git":  {
+                                  "status":  "ja_existia",
+                                  "branch_inicial":  "main",
+                                  "develop":  true
+                              },
+                      "gitignore":  {
+                                        "status":  "criado",
+                                        "blocos":  [
+                                                       "frontend",
+                                                       "rust",
+                                                       "_common"
+                                                   ]
+                                    },
+                      "hook":  {
+                                   "status":  "criado"
+                               },
+                      "spec_flow":  {
+                                        "status":  "ignorado"
+                                    },
+                      "stack":  {
+                                    "status":  "criado",
+                                    "valor":  [
+                                                  "frontend",
+                                                  "rust"
+                                              ]
+                                },
+                      "scaffold":  {
+                                       "status":  "criado",
+                                       "framework":  "vite-react-19+axum",
+                                       "versao":  "0.1.0"
+                                   },
+                      "docker":  {
+                                     "status":  "criado",
+                                     "porta":  3001,
+                                     "servicos":  [
+                                                      "postgres",
+                                                      "mongo",
+                                                      "whatsapp-emulator",
+                                                      "app"
+                                                  ]
+                                 },
+                      "agents_md":  {
+                                        "status":  "criado"
+                                    },
+                      "readme":  {
+                                     "status":  "criado"
+                                 },
+                      "graphifyignore":  {
+                                             "status":  "criado",
+                                             "blocos":  [
+                                                            "frontend",
+                                                            "_common"
+                                                        ]
+                                         },
+                      "graphify":  {
+                                       "status":  "criado",
+                                       "grafo_gerado":  true
+                                   },
+                      "commit_inicial":  {
+                                             "status":  "pendente"
+                                         },
+                      "push":  {
+                                   "status":  "pendente"
+                               },
+                      "remote_provider":  {
+                                              "status":  "ja_existia",
+                                              "provedor":  "github"
+                                          },
+                      "isolamento_docker":  {
+                                                "status":  "criado"
+                                            }
+                  }
+}

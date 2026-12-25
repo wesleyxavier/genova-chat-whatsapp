@@ -1,0 +1,89 @@
+name: genova-chat-whatsapp
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: genova
+      POSTGRES_PASSWORD: genova_local_password
+      POSTGRES_DB: genova_chat
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U genova -d genova_chat"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  whatsapp-emulator:
+    image: node:22-bookworm-slim
+    restart: unless-stopped
+    working_dir: /app
+    command: ["node", "src/server.js"]
+    volumes:
+      - ../apps/whatsapp-emulator:/app:ro
+    environment:
+      PORT: "4020"
+      WHATSAPP_APP_SECRET: ${WHATSAPP_APP_SECRET:-local-dev-app-secret}
+      WHATSAPP_PHONE_NUMBER_ID: ${WHATSAPP_PHONE_NUMBER_ID:-100000000000001}
+      TARGET_WEBHOOK_URL: ${TARGET_WEBHOOK_URL:-http://app:3001/api/webhooks/whatsapp}
+    ports:
+      - "4020:4020"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4020/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      whatsapp-emulator:
+        condition: service_healthy
+    environment:
+      PORT: "3001"
+      DATABASE_URL: ${DATABASE_URL:-postgres://genova:genova_local_password@postgres:5432/genova_chat}
+      MONGODB_URI: ${MONGODB_URI:-mongodb://mongo:27017/genova_chat}
+      WHATSAPP_API_BASE_URL: ${WHATSAPP_API_BASE_URL:-http://whatsapp-emulator:4020}
+      WHATSAPP_VERIFY_TOKEN: ${WHATSAPP_VERIFY_TOKEN:-local-dev-verify-token}
+      WHATSAPP_APP_SECRET: ${WHATSAPP_APP_SECRET:-local-dev-app-secret}
+      WHATSAPP_ACCESS_TOKEN: ${WHATSAPP_ACCESS_TOKEN:-local-dev-token}
+      WHATSAPP_PHONE_NUMBER_ID: ${WHATSAPP_PHONE_NUMBER_ID:-100000000000001}
+      SECRETARY_WHATSAPP_NUMBER: ${SECRETARY_WHATSAPP_NUMBER:-5511999999999}
+      AI_FALLBACK_ENABLED: ${AI_FALLBACK_ENABLED:-false}
+    ports:
+      - "${APP_PORT:-3002}:3001"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:3001/api/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  postgres_data:
+  mongo_data:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.214.0.0/24
