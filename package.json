@@ -1,0 +1,13 @@
+{
+  "name": "genova-chat-whatsapp",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "web:dev": "pnpm --filter web dev",
+    "web:build": "pnpm --filter web build",
+    "web:test": "pnpm --filter web test",
+    "emulator:start": "pnpm --filter @genova-chat-whatsapp/whatsapp-emulator start",
+    "emulator:test": "pnpm --filter @genova-chat-whatsapp/whatsapp-emulator test"
+  }
+}

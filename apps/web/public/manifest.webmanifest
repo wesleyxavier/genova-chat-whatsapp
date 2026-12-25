@@ -1,0 +1,17 @@
+{
+  "name": "Igreja Presbiteriana — Atendimento",
+  "short_name": "Igreja IPB",
+  "description": "Horários de culto, endereço, avisos e WebChat de atendimento da igreja.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F6",
+  "theme_color": "#2F7D5B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
