@@ -40,8 +40,8 @@
     "semantic_hash": ""
   },
   "apps/api/src/domain/church.rs": {
-    "mtime": 1798173794.1755233,
-    "ast_hash": "7225c1b35454c57bff4afdbaa05d52e5",
+    "mtime": 1798194178.1719382,
+    "ast_hash": "84bb1dd857018000fbdc07b525433bf9",
     "semantic_hash": ""
   },
   "apps/api/src/domain/mod.rs": {
@@ -70,8 +70,8 @@
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/memory/mod.rs": {
-    "mtime": 1798173858.117222,
-    "ast_hash": "a27e27528f214a25f30b02c85ed5c5f7",
+    "mtime": 1798194178.1755023,
+    "ast_hash": "79823a859d8516c2834e96150103ae96",
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/mod.rs": {
@@ -85,8 +85,8 @@
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/postgres/mod.rs": {
-    "mtime": 1798173858.1286895,
-    "ast_hash": "d7b5a221674b3114e5c6c9d7ec426263",
+    "mtime": 1798194178.1735022,
+    "ast_hash": "c939fc8ebd7885be4f8301b3c3ee919c",
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/whatsapp/cloud_client.rs": {
@@ -160,13 +160,13 @@
     "semantic_hash": ""
   },
   "apps/web/e2e/public-home-and-webchat.spec.ts": {
-    "mtime": 1798174008.443601,
-    "ast_hash": "33290e1965bdeb81ef4a130e7c42012d",
+    "mtime": 1798197356.0205731,
+    "ast_hash": "e57cc1fc40421c8a17216602dc4f7a56",
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1798173786.0668948,
-    "ast_hash": "1d9579cc1bd212667dcc1fdafb1c364f",
+    "mtime": 1798194009.4636066,
+    "ast_hash": "2b8c83ef0b5231a33ef28eb5678b7634",
     "semantic_hash": ""
   },
   "apps/web/playwright.config.ts": {
@@ -190,8 +190,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/domain/entities/church.ts": {
-    "mtime": 1798173798.4181542,
-    "ast_hash": "2d80bfd81bca4b39a77ca49ece07d534",
+    "mtime": 1798194195.233134,
+    "ast_hash": "6280c793fc51a51226b35ddfa3ec4699",
     "semantic_hash": ""
   },
   "apps/web/src/domain/ports/chat_repository.ts": {
@@ -220,13 +220,13 @@
     "semantic_hash": ""
   },
   "apps/web/src/i18n/translations.ts": {
-    "mtime": 1798173825.0145185,
-    "ast_hash": "7a1298321d0981d01704b8c6d0329864",
+    "mtime": 1798193498.6038575,
+    "ast_hash": "0c148853bd13cb77a2a91d9fc2418b93",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/types.ts": {
-    "mtime": 1798173824.996975,
-    "ast_hash": "888d12856be1d9a45b27600b0aae3f15",
+    "mtime": 1798193498.602854,
+    "ast_hash": "fe6dc22381f352807c7cd0b8fa8441e7",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/useI18n.ts": {
@@ -260,8 +260,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/App.tsx": {
-    "mtime": 1798173873.4296677,
-    "ast_hash": "17fb0172b63b5176ce3abc50c865a84d",
+    "mtime": 1798197641.8090532,
+    "ast_hash": "e2cec9ece5e5cc1b9c580c0ddd510ad8",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/atoms/Badge.tsx": {
@@ -275,8 +275,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/atoms/Chip.tsx": {
-    "mtime": 1798173844.805379,
-    "ast_hash": "3a694d64dd30a99e9a13ebac8dcd381e",
+    "mtime": 1798193498.6048577,
+    "ast_hash": "899831ef89413a45485c70b6a8895c43",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/atoms/Input.tsx": {
@@ -285,13 +285,13 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/atoms/LocaleToggle.tsx": {
-    "mtime": 1798173844.8473651,
-    "ast_hash": "8f3be0102add2cee3c5809f0a974fcd3",
+    "mtime": 1798197315.4741096,
+    "ast_hash": "b034af815d9199d0fad90d8aaff0bf59",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/molecules/ChatMessageBubble.tsx": {
-    "mtime": 1798173844.9437976,
-    "ast_hash": "21c5cfc3498fc8e2b4fa45d59c98c9a1",
+    "mtime": 1798193517.0523999,
+    "ast_hash": "3db3cdb9068c58bea0065e35092d9fce",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/molecules/HandoffContactCard.test.tsx": {
@@ -315,8 +315,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/molecules/QuickReplyGroup.tsx": {
-    "mtime": 1798173844.9171038,
-    "ast_hash": "f85eec870398263aa73c82b6d84ecd02",
+    "mtime": 1798193517.0539432,
+    "ast_hash": "51b00c85a4a7011618be14ace7c9cbc8",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/molecules/ScheduleRow.tsx": {
@@ -330,8 +330,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/ChatConversation.tsx": {
-    "mtime": 1798173873.345992,
-    "ast_hash": "6c04d94ae3dc8971821ae9818c50beec",
+    "mtime": 1798193517.0516093,
+    "ast_hash": "3631b91c397c3228fc5023e5fa7d7d34",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/ChatInlinePanel.tsx": {
@@ -340,23 +340,23 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/ChatWidget.tsx": {
-    "mtime": 1798173873.373004,
-    "ast_hash": "ef20d37bbc5add0bbc66fcbde2de29d4",
+    "mtime": 1798193517.0500944,
+    "ast_hash": "b7ce7dc459c83bd3f7a22ba300ef41d4",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/ChurchInfoSection.tsx": {
-    "mtime": 1798173873.3294735,
-    "ast_hash": "e179df8f976fd229164264bd171e72b1",
+    "mtime": 1798197641.8065393,
+    "ast_hash": "985dd5a5b96ba2dc9060e4ef13eccbac",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/PublicFooter.tsx": {
-    "mtime": 1798173873.3855126,
-    "ast_hash": "19066009910815028ed2803ae8746b10",
+    "mtime": 1798197315.4793327,
+    "ast_hash": "9e63e2f223d871e6d3e9613d9eacacc3",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/PublicHeader.tsx": {
-    "mtime": 1798173873.3166742,
-    "ast_hash": "9accbf4ab76513a6c027d857ec57f94b",
+    "mtime": 1798197315.4762018,
+    "ast_hash": "bc3d062de08ab5e141815751139052ec",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/hooks/useChurchInfo.ts": {
@@ -375,18 +375,18 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/pages/HomePage.test.tsx": {
-    "mtime": 1798173891.2352355,
-    "ast_hash": "b6135c7bcef4974404832683d79da283",
+    "mtime": 1798197641.8110518,
+    "ast_hash": "b64783320cfa2cf453525410fcf50e06",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/pages/HomePage.tsx": {
-    "mtime": 1798173873.400073,
-    "ast_hash": "ec9ff2cc55e9f7d064c5916717f714b4",
+    "mtime": 1798197641.807047,
+    "ast_hash": "6a1508c81c608da273828b9dfaa9f08e",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/pages/PrivacyPage.tsx": {
-    "mtime": 1798173873.4137087,
-    "ast_hash": "9b145985f41db7a2975076284e0805b8",
+    "mtime": 1798194840.6614053,
+    "ast_hash": "a167617ca6bdcf533e6d1bd77b79e800",
     "semantic_hash": ""
   },
   "apps/web/src/test/setup.ts": {
@@ -435,13 +435,13 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1798173680.0507302,
-    "ast_hash": "9cc66569a57458038e10ec81e2e116ef",
+    "mtime": 1798191704.8253102,
+    "ast_hash": "c9718a1ee347c0fa695d49964d4f9479",
     "semantic_hash": ""
   },
   "scripts/docker-up.ps1": {
-    "mtime": 1798173708.9058537,
-    "ast_hash": "2beb0415604aa7796690d13274c05e66",
+    "mtime": 1798191791.1713862,
+    "ast_hash": "08698da08179b63e8e8ed10be29eb307",
     "semantic_hash": ""
   },
   "AGENTS.md": {
@@ -460,8 +460,8 @@
     "semantic_hash": ""
   },
   "docker/compose.app.yml": {
-    "mtime": 1798173708.899621,
-    "ast_hash": "5b3ff12e26bc607fb20ecaae4df38201",
+    "mtime": 1798191791.1132736,
+    "ast_hash": "155928621d14b94969369cb777688cbf",
     "semantic_hash": ""
   },
   "docs/0.1.0/design/design-system.md": {
@@ -487,6 +487,61 @@
   "apps/web/public/icon.svg": {
     "mtime": 1798173786.1601522,
     "ast_hash": "a9a178302dd40b7b9a12d720197620e9",
+    "semantic_hash": ""
+  },
+  "apps/api/migrations/0002_update_church_address_and_coords.sql": {
+    "mtime": 1798194022.694805,
+    "ast_hash": "6a421b384ded153813a0ddad36406ed3",
+    "semantic_hash": ""
+  },
+  "apps/api/migrations/0003_add_social_links.sql": {
+    "mtime": 1798194178.169938,
+    "ast_hash": "96312dd499a29524d339749c7c110310",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/atoms/ChurchFamilyLogo.tsx": {
+    "mtime": 1798193498.5998454,
+    "ast_hash": "557d202298decdbf3a4574e8c3d6133d",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/molecules/ChurchMap.tsx": {
+    "mtime": 1798197340.032524,
+    "ast_hash": "73c93443ebb0da84fe45a7c2e64169fa",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/AnnouncementsSection.tsx": {
+    "mtime": 1798197626.9068696,
+    "ast_hash": "21cd7e565304c81c75f5c35ef27203a6",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/FloatingChatLauncher.test.tsx": {
+    "mtime": 1798197641.8120515,
+    "ast_hash": "4a27d69b9ed7909cd41f0d68de85f384",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/FloatingChatLauncher.tsx": {
+    "mtime": 1798197626.9008663,
+    "ast_hash": "64a962546e8d9377ebf4fe9e66f46b6d",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/HeroSection.tsx": {
+    "mtime": 1798197626.9028716,
+    "ast_hash": "c7a74fbba58a5fa0c6e77689c55bcdb8",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/LocationAndSecretarySection.tsx": {
+    "mtime": 1798197626.9048703,
+    "ast_hash": "0377732c9bda177c4d84a1ef59abd6d8",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/MinistriesSection.tsx": {
+    "mtime": 1798197626.9058702,
+    "ast_hash": "613aad037d1d2370aa0ea42c025a0761",
+    "semantic_hash": ""
+  },
+  "apps/web/src/presentation/components/organisms/SchedulesSection.tsx": {
+    "mtime": 1798197626.9038703,
+    "ast_hash": "c687dc83bc60fd9b3e75e595175e084e",
     "semantic_hash": ""
   }
 }

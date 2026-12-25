@@ -470,7 +470,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "apps_api_src_application_messages_normalize_text",
-      "community": 1,
+      "community": 6,
       "norm_label": "normalize_text()"
     },
     {
@@ -510,7 +510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message",
-      "community": 1,
+      "community": 6,
       "norm_label": "process_message.rs"
     },
     {
@@ -610,7 +610,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_processmessageusecase_execute",
-      "community": 1,
+      "community": 6,
       "norm_label": ".execute()"
     },
     {
@@ -640,7 +640,7 @@
       "source_location": "L390",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_is_reset_command",
-      "community": 1,
+      "community": 6,
       "norm_label": "is_reset_command()"
     },
     {
@@ -650,7 +650,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_rs_option",
-      "community": 1,
+      "community": 6,
       "norm_label": "option"
     },
     {
@@ -660,7 +660,7 @@
       "source_location": "L400",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_is_handoff_trigger",
-      "community": 1,
+      "community": 6,
       "norm_label": "is_handoff_trigger()"
     },
     {
@@ -670,7 +670,7 @@
       "source_location": "L418",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_match_menu_node",
-      "community": 1,
+      "community": 6,
       "norm_label": "match_menu_node()"
     },
     {
@@ -680,7 +680,7 @@
       "source_location": "L449",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_match_faq",
-      "community": 1,
+      "community": 6,
       "norm_label": "match_faq()"
     },
     {
@@ -690,7 +690,7 @@
       "source_location": "L480",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_build_menu_options",
-      "community": 1,
+      "community": 6,
       "norm_label": "build_menu_options()"
     },
     {
@@ -700,7 +700,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_rs_vec",
-      "community": 1,
+      "community": 6,
       "norm_label": "vec"
     },
     {
@@ -710,7 +710,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_rs_quickreplyoption",
-      "community": 1,
+      "community": 6,
       "norm_label": "quickreplyoption"
     },
     {
@@ -720,7 +720,7 @@
       "source_location": "L493",
       "_origin": "ast",
       "id": "apps_api_src_application_process_message_build_follow_up_options",
-      "community": 1,
+      "community": 6,
       "norm_label": "build_follow_up_options()"
     },
     {
@@ -740,7 +740,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_api_src_domain_bot_channel",
-      "community": 4,
+      "community": 1,
       "norm_label": "channel"
     },
     {
@@ -750,7 +750,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_api_src_domain_bot_channel_as_str",
-      "community": 4,
+      "community": 1,
       "norm_label": ".as_str()"
     },
     {
@@ -940,7 +940,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "apps_api_src_domain_bot_sessionstate",
-      "community": 4,
+      "community": 5,
       "norm_label": "sessionstate"
     },
     {
@@ -950,7 +950,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "datetime",
-      "community": 4,
+      "community": 5,
       "norm_label": "datetime"
     },
     {
@@ -970,7 +970,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "apps_api_src_domain_bot_botevent",
-      "community": 4,
+      "community": 5,
       "norm_label": "botevent"
     },
     {
@@ -980,7 +980,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "uuid",
-      "community": 4,
+      "community": 5,
       "norm_label": "uuid"
     },
     {
@@ -1020,7 +1020,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_rs_option",
-      "community": 2,
+      "community": 5,
       "norm_label": "option"
     },
     {
@@ -1090,7 +1090,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_menunode",
-      "community": 2,
+      "community": 5,
       "norm_label": "menunode"
     },
     {
@@ -1100,7 +1100,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_menunode_label_for",
-      "community": 2,
+      "community": 5,
       "norm_label": ".label_for()"
     },
     {
@@ -1110,7 +1110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_rs_locale",
-      "community": 2,
+      "community": 5,
       "norm_label": "locale"
     },
     {
@@ -1120,7 +1120,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_menunode_response_for",
-      "community": 2,
+      "community": 5,
       "norm_label": ".response_for()"
     },
     {
@@ -1140,7 +1140,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "apps_api_src_domain_church_faqentry_answer_for",
-      "community": 2,
+      "community": 5,
       "norm_label": ".answer_for()"
     },
     {
@@ -1460,7 +1460,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_memory_mod_default_menu_nodes",
-      "community": 2,
+      "community": 5,
       "norm_label": "default_menu_nodes()"
     },
     {
@@ -1970,7 +1970,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod",
-      "community": 4,
+      "community": 5,
       "norm_label": "mod.rs"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository",
-      "community": 6,
+      "community": 5,
       "norm_label": "postgresknowledgerepository"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "pgpool",
-      "community": 6,
+      "community": 5,
       "norm_label": "pgpool"
     },
     {
@@ -2000,7 +2000,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_new",
-      "community": 6,
+      "community": 5,
       "norm_label": ".new()"
     },
     {
@@ -2010,7 +2010,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_rs_self",
-      "community": 6,
+      "community": 5,
       "norm_label": "self"
     },
     {
@@ -2020,7 +2020,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_connect_and_migrate",
-      "community": 6,
+      "community": 5,
       "norm_label": ".connect_and_migrate()"
     },
     {
@@ -2030,7 +2030,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_rs_result",
-      "community": 6,
+      "community": 5,
       "norm_label": "result"
     },
     {
@@ -2040,7 +2040,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_get_church_profile",
-      "community": 6,
+      "community": 5,
       "norm_label": ".get_church_profile()"
     },
     {
@@ -2050,7 +2050,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_list_menu_nodes",
-      "community": 6,
+      "community": 5,
       "norm_label": ".list_menu_nodes()"
     },
     {
@@ -2060,7 +2060,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_rs_vec",
-      "community": 6,
+      "community": 5,
       "norm_label": "vec"
     },
     {
@@ -2070,7 +2070,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_list_faq_entries",
-      "community": 6,
+      "community": 5,
       "norm_label": ".list_faq_entries()"
     },
     {
@@ -2080,7 +2080,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_postgres_mod_postgresknowledgerepository_record_bot_event",
-      "community": 6,
+      "community": 5,
       "norm_label": ".record_bot_event()"
     },
     {
@@ -2090,7 +2090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client",
-      "community": 39,
+      "community": 4,
       "norm_label": "cloud_client.rs"
     },
     {
@@ -2100,7 +2100,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_whatsappcloudclient",
-      "community": 39,
+      "community": 4,
       "norm_label": "whatsappcloudclient"
     },
     {
@@ -2110,7 +2110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "client",
-      "community": 39,
+      "community": 4,
       "norm_label": "client"
     },
     {
@@ -2120,7 +2120,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_rs_string",
-      "community": 39,
+      "community": 4,
       "norm_label": "string"
     },
     {
@@ -2130,7 +2130,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_whatsappcloudclient_new",
-      "community": 39,
+      "community": 4,
       "norm_label": ".new()"
     },
     {
@@ -2140,7 +2140,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_rs_self",
-      "community": 39,
+      "community": 4,
       "norm_label": "self"
     },
     {
@@ -2150,7 +2150,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_whatsappcloudclient_post_message",
-      "community": 39,
+      "community": 4,
       "norm_label": ".post_message()"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_rs_value",
-      "community": 39,
+      "community": 4,
       "norm_label": "value"
     },
     {
@@ -2170,7 +2170,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_rs_result",
-      "community": 39,
+      "community": 4,
       "norm_label": "result"
     },
     {
@@ -2180,7 +2180,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_whatsappcloudclient_build_quick_replies_payload",
-      "community": 39,
+      "community": 4,
       "norm_label": ".build_quick_replies_payload()"
     },
     {
@@ -2190,7 +2190,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_rs_quickreplyoption",
-      "community": 39,
+      "community": 4,
       "norm_label": "quickreplyoption"
     },
     {
@@ -2200,7 +2200,7 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_whatsappcloudclient_send_reply",
-      "community": 39,
+      "community": 4,
       "norm_label": ".send_reply()"
     },
     {
@@ -2210,7 +2210,7 @@
       "source_location": "L179",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_whatsapp_cloud_client_truncate_chars",
-      "community": 39,
+      "community": 4,
       "norm_label": "truncate_chars()"
     },
     {
@@ -3550,7 +3550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_load_church_info",
-      "community": 0,
+      "community": 3,
       "norm_label": "load_church_info.ts"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_load_church_info_loadchurchinfo",
-      "community": 0,
+      "community": 3,
       "norm_label": "loadchurchinfo()"
     },
     {
@@ -3680,7 +3680,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_chat_chaterrorkind",
-      "community": 11,
+      "community": 3,
       "norm_label": "chaterrorkind"
     },
     {
@@ -3770,7 +3770,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_church_churchinfo",
-      "community": 0,
+      "community": 3,
       "norm_label": "churchinfo"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_ports_church_repository",
-      "community": 0,
+      "community": 3,
       "norm_label": "church_repository.ts"
     },
     {
@@ -3880,7 +3880,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_ports_church_repository_churchrepository",
-      "community": 0,
+      "community": 3,
       "norm_label": "churchrepository"
     },
     {
@@ -3890,7 +3890,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_ports_church_repository_churchrepository_getpublicchurchinfo",
-      "community": 0,
+      "community": 3,
       "norm_label": ".getpublicchurchinfo()"
     },
     {
@@ -3940,7 +3940,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "apps_web_src_i18n_i18ncontext_i18nproviderprops",
-      "community": 3,
+      "community": 12,
       "norm_label": "i18nproviderprops"
     },
     {
@@ -4090,7 +4090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_http_church_api_repository",
-      "community": 0,
+      "community": 3,
       "norm_label": "church_api_repository.ts"
     },
     {
@@ -4100,7 +4100,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_http_church_api_repository_churchapirepository",
-      "community": 0,
+      "community": 3,
       "norm_label": "churchapirepository"
     },
     {
@@ -4230,7 +4230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge",
-      "community": 0,
+      "community": 12,
       "norm_label": "badge.tsx"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badgetone",
-      "community": 0,
+      "community": 12,
       "norm_label": "badgetone"
     },
     {
@@ -4250,7 +4250,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badgeprops",
-      "community": 0,
+      "community": 12,
       "norm_label": "badgeprops"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_tonestyles",
-      "community": 0,
+      "community": 12,
       "norm_label": "tonestyles"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badge",
-      "community": 0,
+      "community": 12,
       "norm_label": "badge()"
     },
     {
@@ -4280,7 +4280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button",
-      "community": 11,
+      "community": 0,
       "norm_label": "button.tsx"
     },
     {
@@ -4290,7 +4290,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_buttonvariant",
-      "community": 11,
+      "community": 0,
       "norm_label": "buttonvariant"
     },
     {
@@ -4300,7 +4300,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_buttonsize",
-      "community": 11,
+      "community": 0,
       "norm_label": "buttonsize"
     },
     {
@@ -4310,7 +4310,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_buttonprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "buttonprops"
     },
     {
@@ -4320,7 +4320,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_variantstyles",
-      "community": 11,
+      "community": 0,
       "norm_label": "variantstyles"
     },
     {
@@ -4330,7 +4330,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_sizestyles",
-      "community": 11,
+      "community": 0,
       "norm_label": "sizestyles"
     },
     {
@@ -4340,7 +4340,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_button_button",
-      "community": 11,
+      "community": 0,
       "norm_label": "button()"
     },
     {
@@ -4380,7 +4380,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_churchfamilylogo",
-      "community": 11,
+      "community": 0,
       "norm_label": "churchfamilylogo.tsx"
     },
     {
@@ -4390,7 +4390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_churchfamilylogo_churchfamilylogoprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "churchfamilylogoprops"
     },
     {
@@ -4400,7 +4400,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_churchfamilylogo_churchfamilylogo",
-      "community": 11,
+      "community": 0,
       "norm_label": "churchfamilylogo()"
     },
     {
@@ -4410,7 +4410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_input",
-      "community": 11,
+      "community": 0,
       "norm_label": "input.tsx"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_input_inputprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "inputprops"
     },
     {
@@ -4430,7 +4430,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_input_input",
-      "community": 11,
+      "community": 0,
       "norm_label": "input"
     },
     {
@@ -4530,7 +4530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_handoffcontactcard_test",
-      "community": 0,
+      "community": 12,
       "norm_label": "handoffcontactcard.test.tsx"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_handoffcontactcard",
-      "community": 0,
+      "community": 12,
       "norm_label": "handoffcontactcard.tsx"
     },
     {
@@ -4550,7 +4550,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_handoffcontactcard_handoffcontactcardprops",
-      "community": 0,
+      "community": 12,
       "norm_label": "handoffcontactcardprops"
     },
     {
@@ -4560,7 +4560,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_handoffcontactcard_handoffcontactcard",
-      "community": 0,
+      "community": 12,
       "norm_label": "handoffcontactcard()"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_inlineerrorbanner",
-      "community": 11,
+      "community": 0,
       "norm_label": "inlineerrorbanner.tsx"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_inlineerrorbanner_inlineerrorbannerprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "inlineerrorbannerprops"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_inlineerrorbanner_inlineerrorbanner",
-      "community": 11,
+      "community": 0,
       "norm_label": "inlineerrorbanner()"
     },
     {
@@ -4750,7 +4750,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatconversation",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatconversation.tsx"
     },
     {
@@ -4760,7 +4760,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatconversation_chatconversationprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatconversationprops"
     },
     {
@@ -4770,7 +4770,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatconversation_chatconversation",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatconversation()"
     },
     {
@@ -4780,7 +4780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatinlinepanel",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatinlinepanel.tsx"
     },
     {
@@ -4790,7 +4790,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatinlinepanel_chatinlinepanelprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatinlinepanelprops"
     },
     {
@@ -4800,7 +4800,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatinlinepanel_chatinlinepanel",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatinlinepanel()"
     },
     {
@@ -4810,7 +4810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatwidget",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatwidget.tsx"
     },
     {
@@ -4820,7 +4820,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatwidget_chatwidgetprops",
-      "community": 11,
+      "community": 0,
       "norm_label": "chatwidgetprops"
     },
     {
@@ -4830,7 +4830,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_chatwidget_chatwidget",
-      "community": 12,
+      "community": 0,
       "norm_label": "chatwidget()"
     },
     {
@@ -4850,7 +4850,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_churchinfosection_churchinfosectionprops",
-      "community": 0,
+      "community": 3,
       "norm_label": "churchinfosectionprops"
     },
     {
@@ -4900,7 +4900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_floatingchatlauncher",
-      "community": 12,
+      "community": 3,
       "norm_label": "floatingchatlauncher.tsx"
     },
     {
@@ -4910,7 +4910,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_floatingchatlauncher_floatingchatlauncherprops",
-      "community": 12,
+      "community": 3,
       "norm_label": "floatingchatlauncherprops"
     },
     {
@@ -4920,7 +4920,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_floatingchatlauncher_floatingchatlauncher",
-      "community": 12,
+      "community": 3,
       "norm_label": "floatingchatlauncher()"
     },
     {
@@ -4940,7 +4940,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_herosection_herosectionprops",
-      "community": 0,
+      "community": 3,
       "norm_label": "herosectionprops"
     },
     {
@@ -5120,7 +5120,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_hooks_usechurchinfo",
-      "community": 0,
+      "community": 3,
       "norm_label": "usechurchinfo.ts"
     },
     {
@@ -5130,7 +5130,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_hooks_usechurchinfo_defaultchurchrepository",
-      "community": 0,
+      "community": 3,
       "norm_label": "defaultchurchrepository"
     },
     {
@@ -5140,7 +5140,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_hooks_usechurchinfo_usechurchinforesult",
-      "community": 0,
+      "community": 3,
       "norm_label": "usechurchinforesult"
     },
     {
@@ -5200,7 +5200,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_hooks_usewebchat_usewebchatresult",
-      "community": 11,
+      "community": 0,
       "norm_label": "usewebchatresult"
     },
     {
@@ -5962,6 +5962,16 @@
       "id": "agents_4_comandos_\u00fateis",
       "community": 21,
       "norm_label": "4. comandos uteis"
+    },
+    {
+      "label": "5. Fluxo Obrigat\u00f3rio (Branch, Worktree, Docker, PR e Cleanup)",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "agents_5_fluxo_obrigat\u00f3rio_branch_worktree_docker_pr_e_cleanup",
+      "community": 21,
+      "norm_label": "5. fluxo obrigatorio (branch, worktree, docker, pr e cleanup)"
     },
     {
       "label": "README.md",
@@ -20249,6 +20259,16 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "agents_agents_md_genova_chat_whatsapp",
+      "target": "agents_5_fluxo_obrigat\u00f3rio_branch_worktree_docker_pr_e_cleanup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/0.1.0/design/design-system.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -20788,5 +20808,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c828a871bc645c440e9bf908dbe9112086145067"
+  "built_at_commit": "6982ac2b367c9345979b9dc8b301deff537667de"
 }

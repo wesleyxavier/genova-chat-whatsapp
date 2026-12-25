@@ -10,7 +10,6 @@
   "8": "Backlog Rastreável — Meta 1 (`genova-chat-whatsapp` `0.1.0`)",
   "9": "AppConfig",
   "10": "process_message.rs",
-  "11": "church.ts",
   "12": "I18nContext.tsx",
   "13": "SessionState",
   "14": "compilerOptions",
@@ -37,6 +36,5 @@
   "35": "vite.config.ts",
   "36": "vitest.config.ts",
   "37": "README.md",
-  "38": "docker-up.ps1",
-  "39": "WhatsAppCloudClient"
+  "38": "docker-up.ps1"
 }

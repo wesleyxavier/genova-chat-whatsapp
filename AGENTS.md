@@ -46,3 +46,46 @@ node --test apps/whatsapp-emulator/src/server.test.js
 # Encerrar ambiente Docker local
 .\scripts\docker-up.ps1 -Down
 ```
+
+## 5. Fluxo Obrigatório (Branch, Worktree, Docker, PR e Cleanup)
+
+1. **Branch e Worktree**
+   - Crie toda feature em worktree isolada com base em `develop`:
+     ```powershell
+     git fetch origin
+     git worktree add worktrees/feature-<nome> -b feature/<nome> origin/develop
+     ```
+   - Nunca commite diretamente em `main` ou `develop`.
+
+2. **Desenvolvimento e Migrations**
+   - Para alterar dados ou schema PostgreSQL, crie sempre uma nova migration numerada em `apps/api/migrations/000X_<descricao>.sql`.
+   - Nunca edite migrations já aplicadas (evita erro de checksum no SQLx).
+   - Mantenha o chatbot (`FloatingChatLauncher`) desacoplado das páginas (`HomePage`, `PrivacyPage`), montado em `apps/web/src/presentation/App.tsx`.
+
+3. **Testes e Docker Local (antes de qualquer commit/PR)**
+   - Frontend: execute `npm run typecheck`, `npm test` e `npm run build` em `apps/web`.
+   - Docker: atualize apenas o serviço `app` após mudanças de código:
+     ```powershell
+     docker compose -f docker/compose.app.yml up -d --build --no-deps app
+     ```
+   - Valide `http://127.0.0.1:3002/api/health` e `http://127.0.0.1:3002/api/public/church`.
+
+4. **Commit, Push e PR (somente com autorização explícita)**
+   - Nunca use `--no-verify`; o hook `.git/hooks/pre-commit` deve executar.
+   - Nunca adicione `.env*`, `node_modules/`, `target/`, `*.bak.*` ou `apps/web/test-results/`.
+   - Envie a branch `feature/<nome>` e abra PR para `develop`:
+     ```powershell
+     git push -u origin feature/<nome>
+     gh pr create --base develop --head feature/<nome>
+     ```
+   - Para release em produção, abra PR de `develop` para `main`.
+
+5. **Pós-Merge e Limpeza do Worktree (Windows + Docker)**
+   - Sincronize `develop` e `main` com `git fetch origin`.
+   - Antes de excluir o worktree, recrie o `whatsapp-emulator` a partir da raiz do repositório para liberar o bind mount:
+     ```powershell
+     docker compose -f docker/compose.app.yml up -d --no-build --force-recreate whatsapp-emulator
+     git worktree remove --force worktrees/feature-<nome>
+     git worktree prune
+     ```
+   - Confirme com `git worktree list` que restou apenas o repositório raiz e que a pasta `worktrees/` foi removida.

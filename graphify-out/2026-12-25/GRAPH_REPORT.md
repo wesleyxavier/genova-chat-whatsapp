@@ -1,11 +1,11 @@
 # Graph Report - feature-0.1.0-meta1  (2026-12-25)
 
 ## Corpus Check
-- 94 files · ~27,308 words
+- 105 files · ~29,988 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 622 nodes · 1262 edges · 39 communities (38 shown, 1 thin omitted)
+- 654 nodes · 1338 edges · 40 communities (39 shown, 1 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
@@ -39,13 +39,14 @@
 - AGENTS.md — `genova-chat-whatsapp`
 - health.rs
 - public-home-and-webchat.spec.ts
+- WhatsAppCloudClient
 
 ## God Nodes (most connected - your core abstractions)
 1. `PortError` - 36 edges
-2. `useI18n()` - 25 edges
+2. `useI18n()` - 35 edges
 3. `AppState` - 21 edges
-4. `ProcessMessageUseCase` - 19 edges
-5. `ChurchProfile` - 19 edges
+4. `ChurchProfile` - 20 edges
+5. `ProcessMessageUseCase` - 19 edges
 6. `compilerOptions` - 18 edges
 7. `InMemoryKnowledgeRepository` - 17 edges
 8. `Locale` - 15 edges
@@ -57,49 +58,49 @@
   apps/api/src/presentation/routes/whatsapp_webhook.rs → apps/api/src/infrastructure/whatsapp/signature.rs
 - `main()` --calls--> `build_router()`  [INFERRED]
   apps/api/src/main.rs → apps/api/src/presentation/router.rs
-- `I18nProviderProps` --references--> `Locale`  [EXTRACTED]
-  apps/web/src/i18n/I18nContext.tsx → apps/web/src/domain/entities/chat.ts
 - `main()` --calls--> `build_router()`  [INFERRED]
   apps/api/api/axum.rs → apps/api/src/presentation/router.rs
 - `match_faq()` --calls--> `normalize_text()`  [INFERRED]
+  apps/api/src/application/process_message.rs → apps/api/src/application/messages.rs
+- `match_menu_node()` --calls--> `normalize_text()`  [INFERRED]
   apps/api/src/application/process_message.rs → apps/api/src/application/messages.rs
 
 ## Import Cycles
 - None detected.
 
-## Communities (39 total, 1 thin omitted)
+## Communities (40 total, 1 thin omitted)
 
 ### Community 0 - "useI18n"
-Cohesion: 0.07
-Nodes (45): QuickReplyOption, ReplyBlock, useI18n(), Badge(), BadgeProps, BadgeTone, toneStyles, Button() (+37 more)
+Cohesion: 0.06
+Nodes (47): loadChurchInfo(), ChurchAddress, ChurchAnnouncement, ChurchInfo, ChurchSchedule, ChurchSocialLinks, SecretaryContact, ChurchRepository (+39 more)
 
 ### Community 1 - "AppState"
-Cohesion: 0.08
-Nodes (43): GetPublicChurchUseCase, Arc, Self, String, HandleWhatsAppWebhookUseCase, Arc, Option, Result (+35 more)
+Cohesion: 0.09
+Nodes (39): GetPublicChurchUseCase, Arc, Self, String, HandleWhatsAppWebhookUseCase, Arc, Self, normalize_text() (+31 more)
 
 ### Community 2 - "PortError"
-Cohesion: 0.08
-Nodes (37): AddressInfo, Announcement, ChurchProfile, FaqEntry, String, Vec, SecretaryContact, ServiceSchedule (+29 more)
+Cohesion: 0.09
+Nodes (36): AddressInfo, Announcement, ChurchProfile, FaqEntry, MenuNode, Locale, Option, String (+28 more)
 
 ### Community 3 - "chat.ts"
-Cohesion: 0.11
-Nodes (24): ChatService, createBotMessage(), createMessageId(), createSessionId(), createUserMessage(), trimMessages(), ChatApiError, ChatApiResponse (+16 more)
+Cohesion: 0.08
+Nodes (33): ChatService, createBotMessage(), createMessageId(), createSessionId(), createUserMessage(), trimMessages(), ChatApiError, ChatApiResponse (+25 more)
 
 ### Community 4 - "bot.rs"
-Cohesion: 0.11
-Nodes (20): BotReply, ContactCard, IncomingMessage, Locale, QuickReplyOption, ReplyBlock, ReplySource, Option (+12 more)
+Cohesion: 0.16
+Nodes (17): BotEvent, BotReply, Channel, ContactCard, IncomingMessage, Locale, QuickReplyOption, ReplyBlock (+9 more)
 
 ### Community 5 - "InMemoryKnowledgeRepository"
-Cohesion: 0.13
-Nodes (21): BotEvent, MenuNode, Locale, Option, default_church_profile(), default_faq_entries(), default_menu_nodes(), InMemoryIdempotencyStore (+13 more)
+Cohesion: 0.08
+Nodes (32): PortError, RateLimitDecision, String, default_church_profile(), default_faq_entries(), InMemoryIdempotencyStore, InMemoryKnowledgeRepository, InMemoryRateLimiter (+24 more)
 
 ### Community 6 - "messages.rs"
 Cohesion: 0.12
 Nodes (21): Result, ai_unavailable_text(), back_to_menu_label(), build_wa_url(), fallback_text(), follow_up_prompt(), handoff_description(), handoff_intro() (+13 more)
 
 ### Community 7 - "devDependencies"
-Cohesion: 0.07
-Nodes (29): dependencies, lucide-react, react, react-dom, devDependencies, jsdom, @playwright/test, tailwindcss (+21 more)
+Cohesion: 0.06
+Nodes (31): dependencies, leaflet, lucide-react, react, react-dom, devDependencies, jsdom, @playwright/test (+23 more)
 
 ### Community 8 - "Backlog Rastreável — Meta 1 (`genova-chat-whatsapp` `0.1.0`)"
 Cohesion: 0.07
@@ -110,20 +111,20 @@ Cohesion: 0.12
 Nodes (20): main(), Result, AppConfig, non_empty_env(), Option, Self, String, main() (+12 more)
 
 ### Community 10 - "process_message.rs"
-Cohesion: 0.15
-Nodes (21): normalize_text(), build_follow_up_options(), build_menu_options(), is_handoff_trigger(), is_reset_command(), match_faq(), match_menu_node(), Option (+13 more)
+Cohesion: 0.35
+Nodes (10): ChatMessageRequest, post_message(), IntoResponse, Json, Option, Query, State, String (+2 more)
 
 ### Community 11 - "church.ts"
-Cohesion: 0.16
-Nodes (15): loadChurchInfo(), ChurchAddress, ChurchAnnouncement, ChurchInfo, ChurchSchedule, SecretaryContact, ChurchRepository, ChurchApiRepository (+7 more)
+Cohesion: 0.12
+Nodes (18): ChatErrorKind, Button(), ButtonProps, ButtonSize, ButtonVariant, sizeStyles, variantStyles, ChurchFamilyLogo() (+10 more)
 
 ### Community 12 - "I18nContext.tsx"
-Cohesion: 0.15
-Nodes (13): I18nContext, I18nContextValue, I18nProvider(), I18nProviderProps, resolveInitialLocale(), SUPPORTED_LOCALES, translations, TranslationDictionary (+5 more)
+Cohesion: 0.12
+Nodes (15): I18nContext, I18nContextValue, I18nProvider(), resolveInitialLocale(), SUPPORTED_LOCALES, translations, TranslationDictionary, rootElement (+7 more)
 
 ### Community 13 - "SessionState"
-Cohesion: 0.19
-Nodes (13): SessionState, connect_mongo_database(), MongoIdempotencyStore, MongoRateLimiter, MongoSessionStore, Option, Result, Self (+5 more)
+Cohesion: 0.24
+Nodes (14): Option, Result, String, Value, Vec, WebhookChange, WebhookEntry, WebhookInteractive (+6 more)
 
 ### Community 14 - "compilerOptions"
 Cohesion: 0.10
@@ -161,8 +162,12 @@ Nodes (5): 1. Visão Geral e Convenções de Idioma, 2. Stack e Arquitetura, 3. 
 Cohesion: 0.83
 Nodes (3): health(), HealthResponse, Json
 
+### Community 39 - "WhatsAppCloudClient"
+Cohesion: 0.23
+Nodes (8): QuickReplyOption, Result, Self, String, Value, truncate_chars(), WhatsAppCloudClient, Client
+
 ## Knowledge Gaps
-- **127 isolated node(s):** `MOCK_CHURCH`, `name`, `private`, `version`, `type` (+122 more)
+- **130 isolated node(s):** `MOCK_CHURCH`, `name`, `private`, `version`, `type` (+125 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -170,16 +175,16 @@ Nodes (3): health(), HealthResponse, Json
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `AppState` connect `AppState` to `whatsapp_webhook.rs`, `AppConfig`, `process_message.rs`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Why does `PortError` connect `PortError` to `AppState`, `bot.rs`, `InMemoryKnowledgeRepository`, `messages.rs`, `process_message.rs`, `SessionState`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
-- **Why does `ProcessMessageUseCase` connect `AppState` to `process_message.rs`, `PortError`, `messages.rs`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Why does `PortError` connect `InMemoryKnowledgeRepository` to `AppState`, `PortError`, `messages.rs`, `WhatsAppCloudClient`, `SessionState`?**
+  _High betweenness centrality (0.044) - this node is a cross-community bridge._
+- **Why does `ProcessMessageUseCase` connect `AppState` to `PortError`, `SessionState`, `messages.rs`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
 - **What connects `MOCK_CHURCH`, `name`, `private` to the rest of the system?**
-  _127 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _130 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `useI18n` be split into smaller, more focused modules?**
-  _Cohesion score 0.06923076923076923 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0640503517215846 - nodes in this community are weakly interconnected._
 - **Should `AppState` be split into smaller, more focused modules?**
-  _Cohesion score 0.0777323202805377 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09014675052410902 - nodes in this community are weakly interconnected._
 - **Should `PortError` be split into smaller, more focused modules?**
-  _Cohesion score 0.08106219426974144 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08776595744680851 - nodes in this community are weakly interconnected._
